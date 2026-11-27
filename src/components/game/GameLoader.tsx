@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import Link from "next/link";
 import { Maximize, Minimize, Share2, Flag } from "lucide-react";
 
 interface GameLoaderProps {
@@ -81,6 +82,7 @@ export function GameLoader({ gameName, gameUrl }: GameLoaderProps) {
           <button
             onClick={toggleFullscreen}
             title="Fullscreen (F)"
+            aria-label={isFullscreen ? "Exit fullscreen" : "Enter fullscreen"}
             className="flex flex-col items-center gap-1 text-primary bg-transparent border-none p-0 font-heading transition-all duration-300 hover:text-accent hover:-translate-y-0.5"
           >
             {isFullscreen ? (
@@ -92,19 +94,19 @@ export function GameLoader({ gameName, gameUrl }: GameLoaderProps) {
           <button
             onClick={handleShare}
             title="Share"
+            aria-label="Share game"
             className="flex flex-col items-center gap-1 text-primary bg-transparent border-none p-0 font-heading transition-all duration-300 hover:text-accent hover:-translate-y-0.5"
           >
             <Share2 className="w-5 h-5" />
           </button>
-          <a
-            href="https://github.com/NN-Coder/EdCube-STABLE/issues/new"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href={`/bug-report?game=${encodeURIComponent(gameName)}`}
             title="Report Bug"
+            aria-label="Report bug"
             className="flex flex-col items-center gap-1 text-primary transition-all duration-300 hover:text-accent hover:-translate-y-0.5"
           >
             <Flag className="w-5 h-5" />
-          </a>
+          </Link>
         </div>
       </div>
     </div>

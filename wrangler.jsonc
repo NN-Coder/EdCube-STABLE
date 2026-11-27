@@ -36,7 +36,8 @@
     // Game assets bucket (contains game_sources/*)
     {
       "binding": "GAME_ASSETS_BUCKET",
-      "bucket_name": "assets"
+      "bucket_name": "assets",
+      "remote": true
     }
   ],
   "hyperdrive": [

@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Terms of Service",
+  description: "Review the EdCube Terms of Service governing your use of our free online games and services.",
+  alternates: { canonical: "/terms" },
+};
 
 export default function TermsPage() {
   return (
@@ -12,14 +19,14 @@ export default function TermsPage() {
           <section>
             <h2 className="text-xl font-heading font-semibold text-primary mb-3">1. Acceptance of Terms</h2>
             <p>
-              By accessing and using EdCube ("we", "us", "our"), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website or services.
+              By accessing and using EdCube (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website or services.
             </p>
           </section>
 
           <section>
             <h2 className="text-xl font-heading font-semibold text-primary mb-3">2. Description of Service</h2>
             <p>
-              EdCube provides users with access to a collection of free online games, web proxies, and community features (the "Service"). You understand and agree that the Service is provided "AS-IS" and that we assume no responsibility for the timeliness, deletion, mis-delivery, or failure to store any user communications or personalization settings.
+              EdCube provides users with access to a collection of free online games, web proxies, and community features (the &quot;Service&quot;). You understand and agree that the Service is provided &quot;AS-IS&quot; and that we assume no responsibility for the timeliness, deletion, mis-delivery, or failure to store any user communications or personalization settings.
             </p>
           </section>
 
@@ -44,7 +51,7 @@ export default function TermsPage() {
           <section>
             <h2 className="text-xl font-heading font-semibold text-primary mb-3">5. Disclaimer of Warranties</h2>
             <p>
-              Your use of the Service is at your sole risk. The Service is provided on an "AS IS" and "AS AVAILABLE" basis. We expressly disclaim all warranties of any kind, whether express or implied.
+              Your use of the Service is at your sole risk. The Service is provided on an &quot;AS IS&quot; and &quot;AS AVAILABLE&quot; basis. We expressly disclaim all warranties of any kind, whether express or implied.
             </p>
           </section>
 

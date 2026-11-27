@@ -14,6 +14,39 @@ export type Database = {
   }
   public: {
     Tables: {
+      bug_reports: {
+        Row: {
+          additional_details: string | null
+          created_at: string
+          details: string
+          id: string
+          status: string
+          title: string
+          user_id: string | null
+          username: string
+        }
+        Insert: {
+          additional_details?: string | null
+          created_at?: string
+          details: string
+          id?: string
+          status?: string
+          title: string
+          user_id?: string | null
+          username: string
+        }
+        Update: {
+          additional_details?: string | null
+          created_at?: string
+          details?: string
+          id?: string
+          status?: string
+          title?: string
+          user_id?: string | null
+          username?: string
+        }
+        Relationships: []
+      }
       categories: {
         Row: {
           id: string
@@ -26,6 +59,39 @@ export type Database = {
         Update: {
           id?: string
           name?: string
+        }
+        Relationships: []
+      }
+      game_requests: {
+        Row: {
+          additional_details: string | null
+          created_at: string
+          details: string
+          id: string
+          status: string
+          title: string
+          user_id: string | null
+          username: string
+        }
+        Insert: {
+          additional_details?: string | null
+          created_at?: string
+          details: string
+          id?: string
+          status?: string
+          title: string
+          user_id?: string | null
+          username: string
+        }
+        Update: {
+          additional_details?: string | null
+          created_at?: string
+          details?: string
+          id?: string
+          status?: string
+          title?: string
+          user_id?: string | null
+          username?: string
         }
         Relationships: []
       }

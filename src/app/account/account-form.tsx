@@ -2,7 +2,7 @@
 
 import { useState, useRef } from "react";
 import { createClient } from "@/utils/supabase/client";
-import { Camera, Check, AlertCircle, KeyRound, LogOut } from "lucide-react";
+import { Camera, Check, AlertCircle, LogOut } from "lucide-react";
 import Image from "next/image";
 import type { User } from "@supabase/supabase-js";
 

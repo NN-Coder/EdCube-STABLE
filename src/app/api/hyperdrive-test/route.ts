@@ -8,7 +8,7 @@ export async function GET() {
     
     // Execute a minimal test query via Hyperdrive connection pool
     const startTime = Date.now();
-    const rows = await query(env as any, "SELECT 1 as hyperdrive_status, current_setting('server_version') as pg_version");
+    const rows = await query(env, "SELECT 1 as hyperdrive_status, current_setting('server_version') as pg_version");
     const durationMs = Date.now() - startTime;
 
     return NextResponse.json({ 
@@ -19,10 +19,11 @@ export async function GET() {
       data: rows 
     }, { status: 200 });
 
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("Hyperdrive test error:", error);
+    const message = error instanceof Error ? error.message : "Internal server error";
     return NextResponse.json(
-      { success: false, error: error.message || "Internal server error" },
+      { success: false, error: message },
       { status: 500 }
     );
   }

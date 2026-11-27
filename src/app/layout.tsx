@@ -13,17 +13,57 @@ const orbitron = Orbitron({
   subsets: ["latin"],
 });
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://edcube.edcube.workers.dev";
+
 export const metadata: Metadata = {
-  title: "EdCube | Amazing Free Games",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "EdCube | Amazing Free Games",
+    template: "EdCube | %s",
+  },
   description:
-    "Your ultimate destination for gaming. Unlimited online free games!",
+    "Your ultimate destination for gaming. Play unlimited free online browser games including 1v1.lol, Slope, Retro Bowl, Subway Surfers, and more on EdCube!",
+  keywords: [
+    "EdCube",
+    "free online games",
+    "browser games",
+    "html5 games",
+    "arcade games",
+    "play free games online",
+  ],
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     title: "EdCube | Amazing Free Games",
     description:
-      "Your ultimate destination for gaming. Unlimited online free games!",
+      "Your ultimate destination for gaming. Play unlimited free online browser games on EdCube!",
+    url: "/",
+    siteName: "EdCube",
+    locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "/logo.jpg",
+        alt: "EdCube Logo",
+      },
+    ],
   },
-  robots: "index, follow",
+  twitter: {
+    card: "summary_large_image",
+    title: "EdCube | Amazing Free Games",
+    description:
+      "Your ultimate destination for gaming. Play unlimited free online browser games on EdCube!",
+    images: ["/logo.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
 };
 
 export default function RootLayout({

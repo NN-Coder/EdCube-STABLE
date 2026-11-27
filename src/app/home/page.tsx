@@ -110,12 +110,14 @@ export default function HomePage() {
           {/* Arrows */}
           <button
             onClick={() => moveSlide(-1)}
+            aria-label="Previous featured game"
             className="absolute left-5 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-black/60 border-2 border-primary text-primary flex items-center justify-center hover:bg-primary hover:text-background transition-all duration-300 hover:shadow-[0_0_15px_rgba(0,255,204,0.4)]"
           >
             <ChevronLeft className="w-5 h-5" />
           </button>
           <button
             onClick={() => moveSlide(1)}
+            aria-label="Next featured game"
             className="absolute right-5 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-black/60 border-2 border-primary text-primary flex items-center justify-center hover:bg-primary hover:text-background transition-all duration-300 hover:shadow-[0_0_15px_rgba(0,255,204,0.4)]"
           >
             <ChevronRight className="w-5 h-5" />
@@ -136,6 +138,7 @@ export default function HomePage() {
             <input
               type="text"
               placeholder="Search games..."
+              aria-label="Search games"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               className="bg-transparent border-none text-primary font-heading text-base w-full outline-none search-input"

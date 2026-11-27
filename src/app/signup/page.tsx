@@ -113,7 +113,7 @@ export default function SignupPage() {
 
       // 4. Redirect to home
       window.location.href = "/home";
-    } catch (err) {
+    } catch {
       setError("An unexpected error occurred during sign up.");
       setLoading(false);
     }

@@ -93,7 +93,7 @@ function LoginForm() {
       }
 
       window.location.href = "/home";
-    } catch (err) {
+    } catch {
       setError("An unexpected error occurred.");
       setLoading(false);
     }

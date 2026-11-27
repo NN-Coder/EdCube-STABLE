@@ -6,28 +6,22 @@ import { useSearchParams } from "next/navigation";
 import { Send, CheckCircle, AlertCircle } from "lucide-react";
 
 function DMCAForm() {
+  const searchParams = useSearchParams();
   const [email, setEmail] = useState("");
-  const [contentName, setContentName] = useState("");
+  const [contentName, setContentName] = useState(() => searchParams.get("game") ?? "");
   const [reason, setReason] = useState("");
   const [status, setStatus] = useState<{ type: "success" | "error"; message: string } | null>(null);
   const [loading, setLoading] = useState(false);
-  const searchParams = useSearchParams();
   const supabase = createClient();
 
   useEffect(() => {
-    // Auto-fill from query params
-    const game = searchParams.get("game");
-    if (game) {
-      setContentName(game);
-    }
-
     // Auto-fill email if logged in
     supabase.auth.getUser().then(({ data: { user } }) => {
       if (user?.email) {
         setEmail(user.email);
       }
     });
-  }, [searchParams, supabase]);
+  }, [supabase]);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();

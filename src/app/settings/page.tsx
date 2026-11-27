@@ -1,3 +1,11 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Settings",
+  description: "Customize your EdCube preferences and settings.",
+  robots: { index: false, follow: false },
+};
+
 export default function SettingsPage() {
   return (
     <div className="flex flex-col items-center justify-center min-h-[60vh] px-[5%] text-center">

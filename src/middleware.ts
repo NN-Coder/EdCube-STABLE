@@ -15,6 +15,6 @@ export const config = {
      * - api/r2 (R2 proxy routes — let game assets through without session check)
      * Feel free to modify this pattern to include more paths.
      */
-    "/((?!_next/static|_next/image|favicon.ico|api/r2|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
+    "/((?!_next/static|_next/image|favicon.ico|sitemap\\.xml|robots\\.txt|api/r2|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
   ],
 };

@@ -1,3 +1,11 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Proxy",
+  description: "Access the EdCube web proxy.",
+  alternates: { canonical: "/proxy" },
+};
+
 export default function ProxyPage() {
   return (
     <div className="flex flex-col items-center justify-center min-h-[60vh] px-[5%] text-center">
