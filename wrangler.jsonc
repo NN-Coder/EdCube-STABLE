@@ -15,7 +15,7 @@
     "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_DEFAULT_KEY": "sb_publishable_nvAJbIyh32mLYlMmCAUeaQ_IERYW9SX",
     "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY": "sb_publishable_nvAJbIyh32mLYlMmCAUeaQ_IERYW9SX",
     "NEXT_PUBLIC_SITE_URL": "https://edcube.edcube.workers.dev",
-    "NEXT_PUBLIC_WISP_URL": "ws://localhost:4000/"
+    "NEXT_PUBLIC_WISP_URL": "wss://edcube-wisp-server.onrender.com"
   },
   "assets": {
     "directory": ".open-next/assets",
