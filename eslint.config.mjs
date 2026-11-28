@@ -13,6 +13,14 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
     "docs/legacy/**",
+    ".open-next/**",
+    ".wrangler/**",
+    "public/scramjet/**",
+    "public/controller/**",
+    "public/baremux/**",
+    "public/libcurl/**",
+    "public/uv/**",
+    "public/sw.js",
   ]),
 ]);
 

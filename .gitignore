@@ -74,3 +74,13 @@ next-env.d.ts
 .turbo
 .eslintcache
 
+# Generated Proxy Static Bundles (synced from node_modules via postinstall)
+/public/scramjet/
+/public/controller/
+/public/baremux/
+/public/libcurl/
+/public/uv/uv.bundle.js
+/public/uv/uv.client.js
+/public/uv/uv.handler.js
+/public/uv/uv.sw.js
+

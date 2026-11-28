@@ -83,6 +83,7 @@ export default function RootLayout({
       <body
         className="min-h-screen font-heading antialiased flex flex-col overflow-x-hidden"
         style={{ background: "linear-gradient(135deg, #1a0a2a, #0a0a1a, #05010a)" }}
+        suppressHydrationWarning
       >
         <ThemeProvider
           attribute="class"
